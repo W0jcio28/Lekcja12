@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lekcja 12</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="script.js"></script>
+</head>
+
+<body>
+    <div id="div1">
+        <span>span w div 1</span><br>
+        <span>span w div 1</span>
+
+        <div id="div2">
+            <span>span w div 2</span>
+            <ul id="list1">
+                <li>Element listy 1</li>
+                <li>
+                    Element listy 1
+                    <ul id="list2">
+                        <li>Element listy 2</li>
+                        <li>Element listy 2</li>
+                        <ul id="list3">
+                            <li>Element listy 3</li>
+                            <li>Element listy 3</li>
+                        </ul>
+                    </ul>
+                </li>
+            </ul>
+            <div id="div3">
+                <p id="p1">Paragraf 1</p>
+                <p id="p2">Paragraf 2</p>
+                <p id="p3">Paragraf 3</p>
+                <a href="https://www.youtube.com/">Link</a>
+            </div>
+        </div>
+    </div>
+
+    <button id="showParents">Pokaż przodków p3</button>
+    <button id="showChildren">Pokaż dzieci div1</button>
+
+
+</body>
+
+</html>
